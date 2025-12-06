@@ -1,0 +1,161 @@
+# 🎨 WEBSITE ENHANCEMENT PROMPT FOR GOOGLE GEMINI
+
+## 🎯 PROJECT OVERVIEW
+Create a stunning, professional family photo website for a loving couple with their 3-month-old daughter Eliška, celebrating their first Christmas together in 2025. The site should capture nostalgic family moments while maintaining an elegant, mature aesthetic.
+
+## 📋 ORIGINAL REQUIREMENTS
+- **Target Audience**: Loving couple with young child (Eliška, born September 1, 2025)
+- **Content Focus**: Family photos, trips, holidays, special moments with brief nostalgic captions
+- **Style**: NOT kiddy/immature - elegant, sophisticated, romantic but family-oriented
+- **Key Elements**: Top photos, trips, holidays, nostalgia with few meaningful words
+- **Purpose**: Digital family memory book for sharing precious moments
+
+## 🎨 CURRENT WEBSITE ANALYSIS
+The site currently has:
+- ✅ Basic HTML/CSS/JS structure
+- ✅ 106 Christmas photos from nahledovky_full_quality_images/
+- ✅ Czech language content
+- ✅ Responsive design
+- ✅ Lightbox gallery functionality
+- ❌ Lacks visual sophistication and storytelling depth
+
+## 🚀 REQUIRED ENHANCEMENTS
+
+### 1. DESIGN & VISUAL IMPROVEMENTS
+**Color Palette**: Warm, sophisticated colors
+- Primary: Deep burgundy (#722F37) or forest green (#2F4F4F)
+- Secondary: Warm gold (#D4AF37) and soft cream (#F5F5DC)
+- Accent: Gentle lavender (#E6E6FA) for highlights
+- Background: Subtle gradients or textured patterns
+
+**Typography Hierarchy**:
+- Headlines: Elegant serif (Crimson Text, Playfair Display)
+- Body: Clean sans-serif (Inter, Source Sans Pro)
+- Accent: Script font for special quotes (Dancing Script)
+
+**Layout Structure**:
+- Full-screen hero with parallax background
+- Story-driven sections with timeline elements
+- Photo grids with masonry or Pinterest-style layouts
+- Interactive elements and micro-animations
+
+### 2. CONTENT & STORYTELLING
+**Narrative Sections**:
+- "Our Love Story" - Couple's journey
+- "Welcoming Eliška" - Birth and early months
+- "Christmas Magic 2025" - Holiday celebration
+- "Family Moments" - Daily life snapshots
+- "Future Adventures" - Looking forward
+
+**Photo Organization**:
+- Chronological timeline view
+- Categorized galleries (Family, Holidays, Daily Life, Special Occasions)
+- Interactive photo map for trips/locations
+- "Memory Lane" - Random nostalgic flashbacks
+
+**Captions & Storytelling**:
+- Poetic, meaningful Czech captions (3-7 words each)
+- Emotional depth without being sentimental
+- Focus on growth, love, and family bonds
+
+### 3. INTERACTIVE FEATURES
+**Navigation & UX**:
+- Smooth scroll with progress indicator
+- Floating navigation menu
+- Search/filter functionality for photos
+- Dark/light mode toggle
+
+**Photo Interactions**:
+- Advanced lightbox with zoom and pan
+- Photo tagging and categorization
+- "Memory sharing" - export photo with custom messages
+- Social media integration for sharing
+
+**Animations & Effects**:
+- Subtle entrance animations for sections
+- Photo hover effects with gentle transforms
+- Loading animations for better UX
+- Scroll-triggered animations
+
+### 4. TECHNICAL REQUIREMENTS
+**Performance**:
+- Optimized images with WebP format and lazy loading
+- Minimal JavaScript for fast loading
+- Progressive enhancement approach
+- Mobile-first responsive design
+
+**Accessibility**:
+- WCAG 2.1 AA compliance
+- Keyboard navigation support
+- Screen reader friendly
+- High contrast options
+
+**SEO & Metadata**:
+- Proper meta tags for social sharing
+- Structured data for photos
+- Open Graph integration
+- Czech language optimization
+
+### 5. SPECIAL FEATURES
+**Personal Touches**:
+- Eliška's growth timeline with milestones
+- Couple's anniversary counter
+- Weather/location data for trip photos
+- Audio narration option for photo stories
+
+**Interactive Elements**:
+- Photo comparison slider (then/now moments)
+- Guest book for family comments
+- Wish list for future family goals
+- Memory jar - random memory generator
+
+## 🎭 LITERARY INSPIRATION INTEGRATION
+**Little Prince References**:
+- "What is essential is invisible to the eye" - theme throughout
+- Star constellations for trip locations
+- Rose garden metaphor for family growth
+
+**Hitchhiker's Guide Elements**:
+- "Don't Panic" as calming family motto
+- 42 as family inside joke/number
+- Guide entries for "How to be a parent" tips
+
+## 📱 RESPONSIVE & MOBILE DESIGN
+- Touch-friendly navigation
+- Optimized photo layouts for small screens
+- Fast loading on mobile networks
+- Native app-like feel on mobile devices
+
+## 🛠️ TECHNICAL STACK
+- HTML5 with semantic structure
+- Modern CSS with Grid/Flexbox
+- Vanilla JavaScript (no frameworks for speed)
+- CSS animations and transitions
+- Progressive Web App capabilities
+
+## 🎯 SUCCESS METRICS
+- Beautiful, professional appearance
+- Emotional connection with visitors
+- Fast loading and smooth interactions
+- Shareable and memorable content
+- True reflection of family love and growth
+
+## 📝 DELIVERABLES
+1. Complete HTML/CSS/JS files
+2. Optimized image assets
+3. Responsive design for all devices
+4. Cross-browser compatibility
+5. Performance optimized code
+6. Accessibility compliant
+7. SEO ready structure
+
+## 🔄 ITERATION GUIDELINES
+- Start with mobile-first approach
+- Test each feature incrementally
+- Prioritize emotional impact over complexity
+- Maintain clean, maintainable code
+- Focus on storytelling through design
+
+---
+
+**CREATE THIS ENHANCED WEBSITE PROTOTYPE WITH ALL THE ABOVE REQUIREMENTS, FOCUSING ON CREATING A TRULY SPECIAL FAMILY MEMORY SITE THAT CAPTURES THE MAGIC OF THEIR FIRST CHRISTMAS WITH BABY ELIŠKA.**
