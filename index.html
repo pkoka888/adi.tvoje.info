@@ -24,66 +24,136 @@
         <p class="motto">"Všechno, co je důležité, je neviditelné pro oči." - Malý princ<br>"Nepropadej panice a odpověď na otázku života je 42." - Stopařův průvodce</p>
     </header>
 
-    <div class="gallery">
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_0.jpg" data-caption="Naše malá rodinka pod vánočním stromečkem">
-            <img src="nahledovky_full_quality_images/nahledovky_image_0.jpg" alt="Rodinná fotografie 1">
+    <div class="gallery-header">
+        <h2 class="gallery-title">Naše Rodinné Fotografie</h2>
+        <p class="gallery-subtitle">Vzpomínky zachycené v obrazech</p>
+        <div class="gallery-controls">
+            <button class="gallery-filter-btn active" data-filter="all">Všechny</button>
+            <button class="gallery-filter-btn" data-filter="tall">Vertikální</button>
+            <button class="gallery-filter-btn" data-filter="wide">Horizontální</button>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_1.jpg" data-caption="Eliščino první vánoční ráno">
-            <img src="nahledovky_full_quality_images/nahledovky_image_1.jpg" alt="Rodinná fotografie 2">
+    </div>
+
+    <div class="gallery" id="gallery">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_0.jpg" data-caption="Naše malá rodinka pod vánočním stromečkem" data-height="tall">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_0.jpg" alt="Rodinná fotografie 1">
+                <div class="gallery-item-caption">Naše malá rodinka pod vánočním stromečkem</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_2.jpg" data-caption="Krásné rodinné chvíle u krbu">
-            <img src="nahledovky_full_quality_images/nahledovky_image_2.jpg" alt="Rodinná fotografie 3">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_1.jpg" data-caption="Eliščino první vánoční ráno" data-height="wide">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_1.jpg" alt="Rodinná fotografie 2">
+                <div class="gallery-item-caption">Eliščino první vánoční ráno</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_3.jpg" data-caption="Společně zdobíme cukroví">
-            <img src="nahledovky_full_quality_images/nahledovky_image_3.jpg" alt="Rodinná fotografie 4">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_2.jpg" data-caption="Krásné rodinné chvíle u krbu" data-height="tall">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_2.jpg" alt="Rodinná fotografie 3">
+                <div class="gallery-item-caption">Krásné rodinné chvíle u krbu</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_4.jpg" data-caption="Portrét naší rostoucí rodiny">
-            <img src="nahledovky_full_quality_images/nahledovky_image_4.jpg" alt="Rodinná fotografie 5">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_3.jpg" data-caption="Společně zdobíme cukroví" data-height="wide">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_3.jpg" alt="Rodinná fotografie 4">
+                <div class="gallery-item-caption">Společně zdobíme cukroví</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_5.jpg" data-caption="Sněhové procházky s Eliškou">
-            <img src="nahledovky_full_quality_images/nahledovky_image_5.jpg" alt="Rodinná fotografie 6">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_4.jpg" data-caption="Portrét naší rostoucí rodiny" data-height="tall">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_4.jpg" alt="Rodinná fotografie 5">
+                <div class="gallery-item-caption">Portrét naší rostoucí rodiny</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_6.jpg" data-caption="Svátky připravujeme jako rodina">
-            <img src="nahledovky_full_quality_images/nahledovky_image_6.jpg" alt="Rodinná fotografie 7">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_5.jpg" data-caption="Sněhové procházky s Eliškou" data-height="wide">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_5.jpg" alt="Rodinná fotografie 6">
+                <div class="gallery-item-caption">Sněhové procházky s Eliškou</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_7.jpg" data-caption="Eliška objevuje vánoční světýlka">
-            <img src="nahledovky_full_quality_images/nahledovky_image_7.jpg" alt="Rodinná fotografie 8">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_6.jpg" data-caption="Svátky připravujeme jako rodina" data-height="tall">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_6.jpg" alt="Rodinná fotografie 7">
+                <div class="gallery-item-caption">Svátky připravujeme jako rodina</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_8.jpg" data-caption="Naše první vánoční večeře s miminkem">
-            <img src="nahledovky_full_quality_images/nahledovky_image_8.jpg" alt="Rodinná fotografie 9">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_7.jpg" data-caption="Eliška objevuje vánoční světýlka" data-height="wide">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_7.jpg" alt="Rodinná fotografie 8">
+                <div class="gallery-item-caption">Eliška objevuje vánoční světýlka</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_9.jpg" data-caption="Rodinné mazlení na gauči">
-            <img src="nahledovky_full_quality_images/nahledovky_image_9.jpg" alt="Rodinná fotografie 10">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_8.jpg" data-caption="Naše první vánoční večeře s miminkem" data-height="tall">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_8.jpg" alt="Rodinná fotografie 9">
+                <div class="gallery-item-caption">Naše první vánoční večeře s miminkem</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_10.jpg" data-caption="Bali dárečky pro naše malé zlatíčko">
-            <img src="nahledovky_full_quality_images/nahledovky_image_10.jpg" alt="Rodinná fotografie 11">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_9.jpg" data-caption="Rodinné mazlení na gauči" data-height="wide">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_9.jpg" alt="Rodinná fotografie 10">
+                <div class="gallery-item-caption">Rodinné mazlení na gauči</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_11.jpg" data-caption="Eliščina první punčocha">
-            <img src="nahledovky_full_quality_images/nahledovky_image_11.jpg" alt="Rodinná fotografie 12">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_10.jpg" data-caption="Bali dárečky pro naše malé zlatíčko" data-height="tall">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_10.jpg" alt="Rodinná fotografie 11">
+                <div class="gallery-item-caption">Bali dárečky pro naše malé zlatíčko</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_12.jpg" data-caption="Svátky, které si budeme pamatovat navždy">
-            <img src="nahledovky_full_quality_images/nahledovky_image_12.jpg" alt="Rodinná fotografie 13">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_11.jpg" data-caption="Eliščina první punčocha" data-height="wide">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_11.jpg" alt="Rodinná fotografie 12">
+                <div class="gallery-item-caption">Eliščina první punčocha</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_13.jpg" data-caption="Naše láska pokračuje s Eliškou">
-            <img src="nahledovky_full_quality_images/nahledovky_image_13.jpg" alt="Rodinná fotografie 14">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_12.jpg" data-caption="Svátky, které si budeme pamatovat navždy" data-height="tall">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_12.jpg" alt="Rodinná fotografie 13">
+                <div class="gallery-item-caption">Svátky, které si budeme pamatovat navždy</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_14.jpg" data-caption="Rodinné procházky v zimní pohádce">
-            <img src="nahledovky_full_quality_images/nahledovky_image_14.jpg" alt="Rodinná fotografie 15">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_13.jpg" data-caption="Naše láska pokračuje s Eliškou" data-height="wide">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_13.jpg" alt="Rodinná fotografie 14">
+                <div class="gallery-item-caption">Naše láska pokračuje s Eliškou</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_15.jpg" data-caption="Eliška potkává Santu poprvé">
-            <img src="nahledovky_full_quality_images/nahledovky_image_15.jpg" alt="Rodinná fotografie 16">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_14.jpg" data-caption="Rodinné procházky v zimní pohádce" data-height="tall">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_14.jpg" alt="Rodinná fotografie 15">
+                <div class="gallery-item-caption">Rodinné procházky v zimní pohádce</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_16.jpg" data-caption="Peceme vzpomínky společně">
-            <img src="nahledovky_full_quality_images/nahledovky_image_16.jpg" alt="Rodinná fotografie 17">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_15.jpg" data-caption="Eliška potkává Santu poprvé" data-height="wide">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_15.jpg" alt="Rodinná fotografie 16">
+                <div class="gallery-item-caption">Eliška potkává Santu poprvé</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_17.jpg" data-caption="První Vánoce našeho malého zázraku">
-            <img src="nahledovky_full_quality_images/nahledovky_image_17.jpg" alt="Rodinná fotografie 18">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_16.jpg" data-caption="Peceme vzpomínky společně" data-height="tall">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_16.jpg" alt="Rodinná fotografie 17">
+                <div class="gallery-item-caption">Peceme vzpomínky společně</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_18.jpg" data-caption="Láska, smích a čas strávený s rodinou">
-            <img src="nahledovky_full_quality_images/nahledovky_image_18.jpg" alt="Rodinná fotografie 19">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_17.jpg" data-caption="První Vánoce našeho malého zázraku" data-height="wide">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_17.jpg" alt="Rodinná fotografie 18">
+                <div class="gallery-item-caption">První Vánoce našeho malého zázraku</div>
+            </div>
         </div>
-        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_19.jpg" data-caption="Navždy vděční za naši rodinu">
-            <img src="nahledovky_full_quality_images/nahledovky_image_19.jpg" alt="Rodinná fotografie 20">
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_18.jpg" data-caption="Láska, smích a čas strávený s rodinou" data-height="tall">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_18.jpg" alt="Rodinná fotografie 19">
+                <div class="gallery-item-caption">Láska, smích a čas strávený s rodinou</div>
+            </div>
+        </div>
+        <div class="gallery-item" data-src="nahledovky_full_quality_images/nahledovky_image_19.jpg" data-caption="Navždy vděční za naši rodinu" data-height="wide">
+            <div class="gallery-item-inner">
+                <img src="nahledovky_full_quality_images/nahledovky_image_19.jpg" alt="Rodinná fotografie 20">
+                <div class="gallery-item-caption">Navždy vděční za naši rodinu</div>
+            </div>
         </div>
     </div>
 
@@ -271,6 +341,83 @@
                 }
             }
         });
+
+        // Gallery filter functionality
+        const filterButtons = document.querySelectorAll('.gallery-filter-btn');
+        const gallery = document.getElementById('gallery');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const filter = button.dataset.filter;
+
+                // Update active button state
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                // Filter gallery items
+                const galleryItems = document.querySelectorAll('.gallery-item');
+                galleryItems.forEach(item => {
+                    if (filter === 'all') {
+                        item.style.display = 'block';
+                    } else if (filter === 'tall' && item.dataset.height === 'tall') {
+                        item.style.display = 'block';
+                    } else if (filter === 'wide' && item.dataset.height === 'wide') {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+
+                // Re-layout the grid
+                setTimeout(() => {
+                    gallery.style.display = 'none';
+                    gallery.offsetHeight; // Force reflow
+                    gallery.style.display = 'grid';
+                }, 10);
+            });
+        });
+
+        // Accessibility: Add ARIA attributes
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add ARIA labels to gallery items
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            galleryItems.forEach((item, index) => {
+                item.setAttribute('role', 'button');
+                item.setAttribute('aria-label', `Prohlédnout fotografii ${index + 1}: ${item.dataset.caption}`);
+                item.setAttribute('tabindex', '0');
+            });
+
+            // Add ARIA labels to filter buttons
+            const filterBtns = document.querySelectorAll('.gallery-filter-btn');
+            filterBtns.forEach(btn => {
+                btn.setAttribute('aria-label', `Filtrovat galerie podle: ${btn.textContent}`);
+            });
+
+            // Add ARIA live region for gallery status
+            const galleryStatus = document.createElement('div');
+            galleryStatus.setAttribute('aria-live', 'polite');
+            galleryStatus.setAttribute('aria-atomic', 'true');
+            galleryStatus.className = 'sr-only';
+            galleryStatus.textContent = `Galerie obsahuje ${galleryItems.length} fotografií`;
+            document.querySelector('.gallery-header').appendChild(galleryStatus);
+        });
+
+        // Add screen reader only class
+        const style = document.createElement('style');
+        style.textContent = `
+            .sr-only {
+                position: absolute;
+                width: 1px;
+                height: 1px;
+                padding: 0;
+                margin: -1px;
+                overflow: hidden;
+                clip: rect(0, 0, 0, 0);
+                white-space: nowrap;
+                border-width: 0;
+            }
+        `;
+        document.head.appendChild(style);
     </script>
 </body>
 </html>
