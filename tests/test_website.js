@@ -2,7 +2,7 @@ const { test, expect } = require('@playwright/test');
 
 test.describe('Adi Tvoje Info Website Tests', () => {
   test('Homepage loads correctly', async ({ page }) => {
-    await page.goto('https://adi.tvoje.info');
+    await page.goto('http://localhost:8080');
 
     // Check title
     await expect(page).toHaveTitle('Naše Rodinné Vzpomínky - Vánoce 2025');
@@ -18,7 +18,7 @@ test.describe('Adi Tvoje Info Website Tests', () => {
   });
 
   test('Photo gallery displays correctly', async ({ page }) => {
-    await page.goto('https://adi.tvoje.info');
+    await page.goto('http://localhost:8080');
 
     // Check gallery items exist
     const galleryItems = page.locator('.gallery-item');
@@ -30,7 +30,7 @@ test.describe('Adi Tvoje Info Website Tests', () => {
   });
 
   test('Lightbox functionality works', async ({ page }) => {
-    await page.goto('https://adi.tvoje.info');
+    await page.goto('http://localhost:8080');
 
     // Click first gallery item
     const firstItem = page.locator('.gallery-item').first();
@@ -51,7 +51,7 @@ test.describe('Adi Tvoje Info Website Tests', () => {
   });
 
   test('Navigation works in lightbox', async ({ page }) => {
-    await page.goto('https://adi.tvoje.info');
+    await page.goto('http://localhost:8080');
 
     // Open first image
     await page.locator('.gallery-item').first().click();
@@ -69,7 +69,7 @@ test.describe('Adi Tvoje Info Website Tests', () => {
   });
 
   test('Keyboard navigation works', async ({ page }) => {
-    await page.goto('https://adi.tvoje.info');
+    await page.goto('http://localhost:8080');
 
     // Open first image
     await page.locator('.gallery-item').first().click();
@@ -89,7 +89,7 @@ test.describe('Adi Tvoje Info Website Tests', () => {
   });
 
   test('Images load properly', async ({ page }) => {
-    await page.goto('https://adi.tvoje.info');
+    await page.goto('http://localhost:8080');
 
     // Check all images load without errors
     const images = page.locator('.gallery-item img');
@@ -107,7 +107,7 @@ test.describe('Adi Tvoje Info Website Tests', () => {
 
   test('Responsive design works', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 667 }); // iPhone size
-    await page.goto('https://adi.tvoje.info');
+    await page.goto('http://localhost:8080');
 
     // Check header is visible
     const header = page.locator('h1');

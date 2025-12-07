@@ -10,6 +10,14 @@
     </style>
 </head>
 <body>
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Naše Rodinné Vzpomínky</h1>
+            <p class="hero-subtitle">Vánoce 2025 - Oslavujeme naše první svátky s Eliškou</p>
+            <a href="#gallery" class="cta-button">Prozkoumat vzpomínky</a>
+        </div>
+    </section>
+
     <header>
         <h1>Naše Rodinné Vzpomínky</h1>
         <p>Vánoce 2025 - Oslavujeme naše první svátky s Eliškou, narozenou 1. září 2025</p>
@@ -87,12 +95,139 @@
         <span class="nav next" onclick="changeImage(1)">&#10095;</span>
     </div>
 
+    <!-- Story-Driven Timeline Sections -->
+    <section class="timeline-container">
+        <div class="timeline-header">
+            <h2 class="timeline-title">Naše Rodinný Příběh</h2>
+            <p class="timeline-subtitle">Cesta lásky, růstu a společných vzpomínek</p>
+        </div>
+
+        <div class="timeline">
+            <!-- Our Love Story -->
+            <div class="timeline-item" id="love-story">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3 class="timeline-section-title">Naše Láska</h3>
+                    <div class="timeline-date">Září 2021 - Srpen 2025</div>
+                    <p class="timeline-text">Naše cesta začala jako jiskra, která se proměnila v plamen. Každý den spolu nás přibližoval k našemu snu o rodině. Od prvního rande, přes společné cestování, až po okamžik, kdy jsme věděli, že jsme připraveni na další kapitolu - rodičovství.</p>
+                    <div class="timeline-image">
+                        <img src="nahledovky_full_quality_images/nahledovky_image_13.jpg" alt="Naše láska a cesta k rodině">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Welcoming Eliška -->
+            <div class="timeline-item" id="welcoming-eliska">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3 class="timeline-section-title">Příchod Elišky</h3>
+                    <div class="timeline-date">1. září 2025</div>
+                    <p class="timeline-text">Den, kdy se náš svět navždy změnil. V 8:45 ráno jsme poprvé spatřili její modré oči a ucítili její malé ručičky. Eliška přinesla do našeho života nový smysl, nekonečnou lásku a okamžiky, které si budeme navždy pamatovat.</p>
+                    <div class="timeline-image">
+                        <img src="nahledovky_full_quality_images/nahledovky_image_17.jpg" alt="První okamžiky s Eliškou">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Christmas Magic 2025 -->
+            <div class="timeline-item" id="christmas-2025">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3 class="timeline-section-title">Vánoční Kouzlo 2025</h3>
+                    <div class="timeline-date">Prosinec 2025</div>
+                    <p class="timeline-text">První Vánoce s naší malou princeznou byly jako z pohádky. Od zdobení stromečku, přes pečení cukroví, až po okamžik, kdy Eliška poprvé spatřila vánoční stromek. Tyto svátky byly plné smíchu, lásky a magických okamžiků.</p>
+                    <div class="timeline-image">
+                        <img src="nahledovky_full_quality_images/nahledovky_image_0.jpg" alt="Naše první Vánoce s Eliškou">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Family Moments -->
+            <div class="timeline-item" id="family-moments">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3 class="timeline-section-title">Rodinné Okamžiky</h3>
+                    <div class="timeline-date">Den co den</div>
+                    <p class="timeline-text">Každý den s Eliškou je dobrodružství. Od ranního mazlení, přes společné procházky v parku, až po večerní usínání s pohádkou. Tyto malé okamžiky tvoří mozaiku našeho rodinného života a jsou to právě oni, kteří nás dělají šťastnými.</p>
+                    <div class="timeline-image">
+                        <img src="nahledovky_full_quality_images/nahledovky_image_9.jpg" alt="Každodenní rodinné okamžiky">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Future Adventures -->
+            <div class="timeline-item" id="future-adventures">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3 class="timeline-section-title">Budoucí Dobrodružství</h3>
+                    <div class="timeline-date">2026 a dále</div>
+                    <p class="timeline-text">Před námi leží nekonečné možnosti. Od Eliščiných prvních kroků, přes rodinné dovolené, až po okamžik, kdy se z ní stane mladá žena. Těšíme se na každý nový den, každou výzvu a každý úsměv, který nás čeká.</p>
+                    <div class="timeline-image">
+                        <img src="nahledovky_full_quality_images/nahledovky_image_19.jpg" alt="Naše budoucí rodinná dobrodružství">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-navigation">
+            <button class="timeline-nav-btn" onclick="scrollToTimelineItem('love-story')">Naše Láska</button>
+            <button class="timeline-nav-btn" onclick="scrollToTimelineItem('welcoming-eliska')">Příchod Elišky</button>
+            <button class="timeline-nav-btn" onclick="scrollToTimelineItem('christmas-2025')">Vánoce 2025</button>
+            <button class="timeline-nav-btn" onclick="scrollToTimelineItem('family-moments')">Rodinné Okamžiky</button>
+            <button class="timeline-nav-btn" onclick="scrollToTimelineItem('future-adventures')">Budoucí Dobrodružství</button>
+        </div>
+    </section>
+
     <script>
         const galleryItems = document.querySelectorAll('.gallery-item');
         const lightbox = document.getElementById('lightbox');
         const lightboxImg = document.getElementById('lightbox-img');
         const lightboxCaption = document.getElementById('lightbox-caption');
         let currentIndex = 0;
+
+        // Timeline navigation function
+        function scrollToTimelineItem(itemId) {
+            const item = document.getElementById(itemId);
+            if (item) {
+                item.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'center'
+                });
+
+                // Add highlight effect
+                const timelineItems = document.querySelectorAll('.timeline-item');
+                timelineItems.forEach(timelineItem => {
+                    timelineItem.style.opacity = '0.7';
+                });
+                item.style.opacity = '1';
+
+                // Remove highlight after 3 seconds
+                setTimeout(() => {
+                    timelineItems.forEach(timelineItem => {
+                        timelineItem.style.opacity = '1';
+                    });
+                }, 3000);
+            }
+        }
+
+        // Add intersection observer for timeline animations
+        document.addEventListener('DOMContentLoaded', function() {
+            const timelineItems = document.querySelectorAll('.timeline-item');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animation = 'fadeInUp 0.8s ease-out forwards';
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            timelineItems.forEach(item => {
+                observer.observe(item);
+            });
+        });
 
         galleryItems.forEach((item, index) => {
             item.addEventListener('click', () => {
