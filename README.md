@@ -5,46 +5,51 @@ A beautiful, personal website celebrating Eliška's first Christmas (born Septem
 ## ✨ Features
 
 - **Czech Language**: Complete Czech translations throughout
-- **Family Photo Gallery**: Beautiful gallery of Christmas 2025 memories
-- **Countdown Timer**: Live countdown to Christmas 2025
+- **Family Photo Gallery**: Beautiful masonry-style gallery with 20+ Christmas 2025 memories
+- **Interactive Timeline**: Story-driven timeline with family milestones
+- **Lightbox Gallery**: Full-screen image viewer with keyboard and mouse wheel navigation
 - **Responsive Design**: Works perfectly on mobile and desktop
-- **Modern Tech Stack**: React, TypeScript, Tailwind CSS, Framer Motion
-- **Production Ready**: Deployed with nginx and SSL
+- **Vanilla Tech Stack**: Pure HTML, CSS, and JavaScript - no build step required
+- **Production Ready**: Deployed on adi.tvoje.info with nginx and SSL
 
 ## 🚀 Quick Start
 
 ### Prerequisites
-- Node.js 18+
-- npm or yarn
+- A web browser (for viewing)
+- A web server (for hosting)
 
-### Installation
+### Local Development
 ```bash
 git clone https://github.com/pkoka888/adi.tvoje.info.git
 cd adi.tvoje.info
-npm install
+
+# Option 1: Python simple server
+python -m http.server 8000
+
+# Option 2: PHP built-in server
+php -S localhost:8000
+
+# Option 3: Node.js http-server (install first: npm install -g http-server)
+http-server -p 8000
+
+# Visit http://localhost:8000
 ```
 
-### Development
-```bash
-npm run dev
-# Visit http://localhost:3000
-```
-
-### Build for Production
-```bash
-npm run build
-```
+### Deployment
+Simply copy all files to your web server. No build step required!
 
 ## 📁 Project Structure
 
 ```
-├── css/                    # Additional styles
-├── dist/                   # Built production files
-├── nahledovky_full_quality_images/  # Family photos (not in Git)
-├── src/                    # Source code (React components)
-├── tests/                  # Playwright tests
-├── package.json
-├── vite.config.ts         # Build configuration
+├── css/
+│   └── styles.css              # All website styles
+├── nahledovky_full_quality_images/  # Family photos (not in Git for size)
+├── research/                   # Development notes and research
+├── tests/                      # Playwright E2E tests
+├── index.html                  # Main website file
+├── nahledovky_images.json     # Photo metadata
+├── package.json                # Playwright test dependencies only
+├── playwright.config.js        # Test configuration
 └── README.md
 ```
 
@@ -80,10 +85,11 @@ If you get authentication errors, you may need to:
 
 ## 🎨 Design
 
-- **Colors**: Warm burgundy, gold, and cream tones
-- **Fonts**: Crimson Text, Dancing Script, Inter, Playfair Display
+- **Colors**: Warm burgundy (#722F37), gold (#D4AF37), and cream (#F5F5DC) tones
+- **Fonts**: Crimson Text (headlines), Dancing Script (accents), Inter (body)
+- **Layout**: CSS Grid masonry layout for photo gallery
 - **Theme**: Christmas 2025 family celebration
-- **Responsive**: Mobile-first design
+- **Responsive**: Mobile-first design with breakpoints at 480px, 768px, 1200px
 
 ## 📸 Photos
 
@@ -92,10 +98,10 @@ Family photos are stored in `nahledovky_full_quality_images/` directory (exclude
 ## 🧪 Testing
 
 ```bash
-# Run tests
-npm test
+# Install test dependencies (first time only)
+npm install
 
-# Run Playwright tests
+# Run Playwright E2E tests
 npx playwright test
 ```
 
@@ -109,6 +115,25 @@ The website includes complete Czech translations:
 ## 🎄 About Eliška
 
 Eliška was born on September 1, 2025, and this website celebrates her first Christmas with beautiful family memories and photos.
+
+## 🚀 Future Improvements
+
+### Potential Enhancements
+- **Image Optimization**: Compress images further, add WebP format support
+- **Lazy Loading**: Load images as user scrolls for faster initial page load
+- **Admin Panel**: Add web-based interface to upload photos and edit captions
+- **SEO**: Add meta tags, Open Graph tags, and structured data
+- **Performance**: Add service worker for offline support
+- **Analytics**: Track page visits and popular photos
+- **Comments**: Allow family members to leave comments on photos
+- **Multi-year Support**: Archive structure for future Christmas galleries
+
+### Admin Panel Options
+If you want to add an admin interface:
+1. **Backend-as-a-Service**: Firebase, Supabase, or AWS Amplify
+2. **Simple PHP Backend**: Upload photos via form, store metadata in JSON
+3. **Static Site Generator**: Convert to 11ty or Hugo with content management
+4. **Keep it Simple**: Continue editing HTML directly (current approach)
 
 ---
 

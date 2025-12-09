@@ -342,6 +342,20 @@
             }
         });
 
+        // Mouse wheel navigation
+        lightbox.addEventListener('wheel', (e) => {
+            if (lightbox.style.display === 'flex') {
+                e.preventDefault();
+                // Scroll down (positive deltaY) = next image
+                // Scroll up (negative deltaY) = previous image
+                if (e.deltaY > 0) {
+                    changeImage(1);
+                } else if (e.deltaY < 0) {
+                    changeImage(-1);
+                }
+            }
+        });
+
         // Gallery filter functionality
         const filterButtons = document.querySelectorAll('.gallery-filter-btn');
         const gallery = document.getElementById('gallery');
@@ -379,7 +393,7 @@
 
         // Accessibility: Add ARIA attributes
         document.addEventListener('DOMContentLoaded', function() {
-            // Add ARIA labels to gallery items
+            // Přidat ARIA popisy pro položky galerie
             const galleryItems = document.querySelectorAll('.gallery-item');
             galleryItems.forEach((item, index) => {
                 item.setAttribute('role', 'button');
@@ -387,13 +401,13 @@
                 item.setAttribute('tabindex', '0');
             });
 
-            // Add ARIA labels to filter buttons
+            // Přidat ARIA popisy pro tlačítka filtrů
             const filterBtns = document.querySelectorAll('.gallery-filter-btn');
             filterBtns.forEach(btn => {
-                btn.setAttribute('aria-label', `Filtrovat galerie podle: ${btn.textContent}`);
+                btn.setAttribute('aria-label', `Filtrovat galerii podle: ${btn.textContent}`);
             });
 
-            // Add ARIA live region for gallery status
+            // Přidat ARIA oblast pro stav galerie
             const galleryStatus = document.createElement('div');
             galleryStatus.setAttribute('aria-live', 'polite');
             galleryStatus.setAttribute('aria-atomic', 'true');
